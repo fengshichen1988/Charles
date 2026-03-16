@@ -1,0 +1,1 @@
+Something is wrong with my inference.py with flash attnetion, i think i have a corrupted env/installiation, could you help me fix it? 
